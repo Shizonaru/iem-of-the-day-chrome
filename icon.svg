@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191f2e"/>
+      <stop offset="100%" stop-color="#090c12"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#485a8a"/>
+      <stop offset="100%" stop-color="#1f2637"/>
+    </linearGradient>
+    <radialGradient id="auraGrad" cx="48%" cy="54%" r="46%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#7aa2f7" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090c12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shellGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c3448"/>
+      <stop offset="100%" stop-color="#10141e"/>
+    </linearGradient>
+    <linearGradient id="faceplateGrad" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#31394d"/>
+      <stop offset="50%" stop-color="#1d2330"/>
+      <stop offset="100%" stop-color="#11151e"/>
+    </linearGradient>
+    <linearGradient id="cdBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8effc"/>
+      <stop offset="50%" stop-color="#96a8cc"/>
+      <stop offset="100%" stop-color="#d5e1f7"/>
+    </linearGradient>
+    <linearGradient id="goldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d49b"/>
+      <stop offset="50%" stop-color="#c99c54"/>
+      <stop offset="100%" stop-color="#f0cf93"/>
+    </linearGradient>
+    <linearGradient id="cableGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dce6fa"/>
+      <stop offset="100%" stop-color="#7d8fb5"/>
+    </linearGradient>
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2e9f7"/>
+      <stop offset="100%" stop-color="#6f7c9e"/>
+    </linearGradient>
+    <clipPath id="cdClip">
+      <circle cx="62" cy="67" r="17"/>
+    </clipPath>
+  </defs>
+
+  <!-- Squircle Backdrop & Moonlight Glow -->
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="3.5"/>
+  <circle cx="62" cy="67" r="54" fill="url(#auraGrad)"/>
+
+  <!-- Silver-Plated Braided Cable -->
+  <path d="M49 21 C51 9, 102 10, 103 48 C104 72, 100 86, 98 100"
+        fill="none" stroke="url(#cableGrad)" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M49 21 C51 9, 102 10, 103 48 C104 72, 100 86, 98 100"
+        fill="none" stroke="#ffffff" stroke-width="1.8" stroke-dasharray="4 4" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- QDC Cable Plug -->
+  <rect x="42.5" y="21" width="13.5" height="9" rx="2.5" transform="rotate(-7 49 25)"
+        fill="url(#metalGrad)" stroke="#090c12" stroke-width="1.5"/>
+
+  <!-- SGOR Luna Smoked-Resin Housing + Integrated QDC Shoulder -->
+  <path d="M43 30 L56 28 L58 38 C74 35, 92 43, 92 62 C92 82, 74 103, 56 105 C40 107, 32 88, 33 68 C34 50, 39 42, 41 40 Z"
+        fill="url(#shellGrad)" stroke="#4c5c82" stroke-width="2"/>
+
+  <!-- Die-Cast Gunmetal Faceplate -->
+  <path d="M44 41 L59 40 C73 39, 88 46, 88 62 C88 79, 72 98, 56 100 C43 102, 37 86, 37 68 C37 52, 41 44, 44 41 Z"
+        fill="url(#faceplateGrad)" stroke="#55658c" stroke-width="1.2"/>
+
+  <!-- Subtle Top Bevel Highlight -->
+  <path d="M44 43 L59 42 C72 41, 83 47, 86 58 C78 49, 64 46, 44 48 Z"
+        fill="#ffffff" opacity="0.09"/>
+
+  <!-- Central Circular CD-Pattern Moon Medallion -->
+  <circle cx="62" cy="67" r="17" fill="url(#cdBase)"/>
+  <g clip-path="url(#cdClip)">
+    <!-- Anisotropic CD light & shadow flares -->
+    <polygon points="62,67 42,49 56,45" fill="#ffffff" opacity="0.6"/>
+    <polygon points="62,67 82,85 68,89" fill="#7dcfff" opacity="0.45"/>
+    <polygon points="62,67 84,54 81,69" fill="#182030" opacity="0.28"/>
+    <polygon points="62,67 40,80 43,65" fill="#182030" opacity="0.28"/>
+    <!-- Concentric CD micro-grooves -->
+    <circle cx="62" cy="67" r="13.5" fill="none" stroke="#182030" stroke-width="0.9" opacity="0.35"/>
+    <circle cx="62" cy="67" r="10" fill="none" stroke="#182030" stroke-width="0.9" opacity="0.35"/>
+    <circle cx="62" cy="67" r="6.5" fill="none" stroke="#182030" stroke-width="0.9" opacity="0.35"/>
+    <circle cx="62" cy="67" r="3.2" fill="none" stroke="#182030" stroke-width="0.9" opacity="0.4"/>
+  </g>
+  <circle cx="62" cy="67" r="17.5" fill="none" stroke="url(#goldRing)" stroke-width="1.8"/>
+  <circle cx="62" cy="67" r="2.1" fill="#0d111a"/>
+</svg>
